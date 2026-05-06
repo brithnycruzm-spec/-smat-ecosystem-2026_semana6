@@ -1,3 +1,26 @@
+#-General
+.DS_Store
+.vscode/
+.idea/
+
+#Python Backend
+backend/venv/
+backend/__pycache__/
+backend/*.py[cod]
+backend/.env
+backend/*.db
+backend/*.sqlite3
+
+# --- FLUTTER / MOBILE ---
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.pub-cache/
+mobile/.pub/
+mobile/build/
+mobile/android/local.properties
+mobile/ios/Flutter/Generated.xcconfig
+
 # Miscellaneous
 *.class
 *.log

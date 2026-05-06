@@ -1,8 +1,0 @@
-venv/
-__pycache__/
-*.pyc
-mobile/build/
-mobile/.dart_tool/
-mobile/.packages
-mobile/.flutter-plugins
-mobile/.flutter-plugins-dependencies
